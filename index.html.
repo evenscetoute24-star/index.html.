@@ -1,0 +1,174 @@
+!DOCTYPE html>
+<html lang="ht">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diamond Best Price</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#050b1c;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    background:linear-gradient(135deg,#111827,#2563eb);
+}
+
+header h1{
+    color:#00e5ff;
+    font-size:35px;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding:25px;
+}
+
+.card{
+    background:#111827;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 0 15px #2563eb;
+}
+
+.diamond{
+    font-size:50px;
+}
+
+.price{
+    color:#00ff99;
+    font-size:25px;
+    font-weight:bold;
+}
+
+button{
+    background:#00c853;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:25px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#009624;
+}
+
+.payment{
+    text-align:center;
+    background:#0f172a;
+    padding:25px;
+    margin-top:20px;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>💎 Diamond Best Price</h1>
+<p>Achte diamant ou rapid ak sekirite 🎮</p>
+</header>
+
+
+<div class="container">
+
+<div class="card">
+<div class="diamond">💎</div>
+<h2>5 Diamant</h2>
+<p class="price">59 Goud</p>
+<button onclick="buy('5 Diamant')">Acheter</button>
+</div>
+
+
+<div class="card">
+<div class="diamond">💎</div>
+<h2>10 Diamant</h2>
+<p class="price">118 Goud</p>
+<button onclick="buy('10 Diamant')">Acheter</button>
+</div>
+
+
+<div class="card">
+<div class="diamond">💎</div>
+<h2>15 Diamant</h2>
+<p class="price">177 Goud</p>
+<button onclick="buy('15 Diamant')">Acheter</button>
+</div>
+
+
+<div class="card">
+<div class="diamond">💎</div>
+<h2>20 Diamant</h2>
+<p class="price">236 Goud</p>
+<button onclick="buy('20 Diamant')">Acheter</button>
+</div>
+
+
+<div class="card">
+<div class="diamond">💎</div>
+<h2>25 Diamant</h2>
+<p class="price">295 Goud</p>
+<button onclick="buy('25 Diamant')">Acheter</button>
+</div>
+
+
+<div class="card">
+<div class="diamond">💎</div>
+<h2>30 Diamant</h2>
+<p class="price">180 Goud</p>
+<button onclick="buy('30 Diamant')">Acheter</button>
+</div>
+
+</div>
+
+
+<div class="payment">
+
+<h2>💳 Fason Peye</h2>
+
+<p>💚 MonCash : <b>37682904</b></p>
+
+<p>💙 NatCash : <b>33363176</b></p>
+
+</div>
+
+<a href="https://wa.me/50933363176?text=Bonjou,%20mwen%20vle%20achte%20dyaman%20Free%20Fire." target="_blank">
+    <button>Commander sur WhatsApp</button>
+  </a>
+<footer>
+📲 WhatsApp : 33363176
+</footer>
+
+
+<script>
+
+function buy(item){
+
+let message="Bonjou Diamond Best Price, mwen vle achte "+item+".";
+let url="https://wa.me/50933363176?text="+encodeURIComponent(message);
+
+window.open(url,"_blank");
+
+}
+
+</script>
+
+
+</body>
+  </html>
